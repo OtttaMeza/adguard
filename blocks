@@ -1,0 +1,10 @@
+!
+! Title: AdGuard DNS filter
+! Description: List composed of several filters (AdGuard Base filter, Social Media filter, Tracking Protection filter, Mobile Ads filter, EasyList and EasyPrivacy) and simplified specifically to be better compatible with DNS-level ad blocking
+! Version: 1.0.89.80
+! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
+! Last modified: 2026-12-12T20:11:30.777Z
+!
+! Compiled by @adguard/hostlist-compiler v3.0.0
+!
+||www.youtube.com^
